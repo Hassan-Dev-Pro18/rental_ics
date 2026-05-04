@@ -1,0 +1,610 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rental Management System//Rental Bookings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rental Property Bookings - May 2026
+X-WR-TIMEZONE:Asia/Karachi
+
+BEGIN:VTIMEZONE
+TZID:Asia/Karachi
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0500
+TZOFFSETTO:+0500
+TZNAME:PKT
+END:STANDARD
+END:VTIMEZONE
+
+;; ============================================================
+;; RENTAL 1: Sunset Villa
+;; ============================================================
+
+BEGIN:VEVENT
+UID:rental1-booking1-20260501@rentalms.com
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260506
+SUMMARY:🏠 Sunset Villa - Ahmed Khan [BOOKED]
+DESCRIPTION:PROPERTY: Sunset Villa\nLOCATION: DHA Phase 5\, Lahore\nRATE: PKR 25,000/night\nTOTAL: PKR 125,000\n\nGUEST DETAILS:\nName: Ahmed Khan\nPhone: +92-300-1234567\nEmail: ahmed.khan@email.com\nNationality: Pakistani\nGuests: 4 Adults\, 2 Children\nID: 35202-1234567-1\n\nNOTES: Early check-in requested. Non-smoking property. Pool access included.
+LOCATION:DHA Phase 5\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Sunset Villa
+X-RATE-PER-NIGHT:PKR 25000
+X-TOTAL-AMOUNT:PKR 125000
+X-GUEST-NAME:Ahmed Khan
+X-GUEST-PHONE:+92-300-1234567
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Ahmed Khan at Sunset Villa
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental1-booking2-20260510@rentalms.com
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260515
+SUMMARY:🏠 Sunset Villa - Sara Malik [BOOKED]
+DESCRIPTION:PROPERTY: Sunset Villa\nLOCATION: DHA Phase 5\, Lahore\nRATE: PKR 25,000/night\nTOTAL: PKR 125,000\n\nGUEST DETAILS:\nName: Sara Malik\nPhone: +92-321-9876543\nEmail: sara.malik@email.com\nNationality: Pakistani\nGuests: 2 Adults\nID: 35202-9876543-2\n\nNOTES: Anniversary celebration. Decoration package ordered.
+LOCATION:DHA Phase 5\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Sunset Villa
+X-RATE-PER-NIGHT:PKR 25000
+X-TOTAL-AMOUNT:PKR 125000
+X-GUEST-NAME:Sara Malik
+X-GUEST-PHONE:+92-321-9876543
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Sara Malik at Sunset Villa
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental1-booking3-20260520@rentalms.com
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260526
+SUMMARY:🏠 Sunset Villa - James Cooper [BOOKED]
+DESCRIPTION:PROPERTY: Sunset Villa\nLOCATION: DHA Phase 5\, Lahore\nRATE: PKR 28,000/night (Weekend Rate)\nTOTAL: PKR 168,000\n\nGUEST DETAILS:\nName: James Cooper\nPhone: +44-7911-123456\nEmail: j.cooper@gmail.com\nNationality: British\nGuests: 2 Adults\, 1 Child\nPassport: GB1234567\n\nNOTES: International guest. Airport pickup arranged. Requires English-speaking host.
+LOCATION:DHA Phase 5\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Sunset Villa
+X-RATE-PER-NIGHT:PKR 28000
+X-TOTAL-AMOUNT:PKR 168000
+X-GUEST-NAME:James Cooper
+X-GUEST-PHONE:+44-7911-123456
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: James Cooper at Sunset Villa
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental1-rate-may2026@rentalms.com
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260531
+SUMMARY:💰 Sunset Villa - May 2026 Rates
+DESCRIPTION:RATE SCHEDULE - SUNSET VILLA (May 2026)\n\nWeekday Rate (Mon-Thu): PKR 25,000/night\nWeekend Rate (Fri-Sun): PKR 28,000/night\nMonthly Discount: 15% off\nSecurity Deposit: PKR 50,000\n\nAMENITIES INCLUDED:\n✓ Private Pool\n✓ 4 Bedrooms / 4 Bathrooms\n✓ Fully Equipped Kitchen\n✓ WiFi 100Mbps\n✓ Backup Generator\n✓ BBQ Area\n✓ Parking (3 cars)
+LOCATION:DHA Phase 5\, Lahore\, Pakistan
+CATEGORIES:Rates,Sunset Villa
+END:VEVENT
+
+;; ============================================================
+;; RENTAL 2: Blue Bay Cottage
+;; ============================================================
+
+BEGIN:VEVENT
+UID:rental2-booking1-20260502@rentalms.com
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260508
+SUMMARY:🏡 Blue Bay Cottage - Fatima Zaidi [BOOKED]
+DESCRIPTION:PROPERTY: Blue Bay Cottage\nLOCATION: Gulberg III\, Lahore\nRATE: PKR 18,000/night\nTOTAL: PKR 108,000\n\nGUEST DETAILS:\nName: Fatima Zaidi\nPhone: +92-333-4567890\nEmail: fatima.zaidi@yahoo.com\nNationality: Pakistani\nGuests: 3 Adults\, 3 Children\nID: 35202-4567890-3\n\nNOTES: Family vacation. Extra beds requested. Kid-friendly setup needed.
+LOCATION:Gulberg III\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Blue Bay Cottage
+X-RATE-PER-NIGHT:PKR 18000
+X-TOTAL-AMOUNT:PKR 108000
+X-GUEST-NAME:Fatima Zaidi
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Fatima Zaidi at Blue Bay Cottage
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental2-booking2-20260516@rentalms.com
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260521
+SUMMARY:🏡 Blue Bay Cottage - Usman Raza [BOOKED]
+DESCRIPTION:PROPERTY: Blue Bay Cottage\nLOCATION: Gulberg III\, Lahore\nRATE: PKR 18,000/night\nTOTAL: PKR 90,000\n\nGUEST DETAILS:\nName: Usman Raza\nPhone: +92-345-6789012\nEmail: usman.raza@hotmail.com\nNationality: Pakistani\nGuests: 2 Adults\nID: 35202-6789012-4\n\nNOTES: Corporate stay. Invoice required. Parking for 2 vehicles.
+LOCATION:Gulberg III\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Blue Bay Cottage
+X-RATE-PER-NIGHT:PKR 18000
+X-TOTAL-AMOUNT:PKR 90000
+X-GUEST-NAME:Usman Raza
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Usman Raza at Blue Bay Cottage
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental2-rate-may2026@rentalms.com
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260531
+SUMMARY:💰 Blue Bay Cottage - May 2026 Rates
+DESCRIPTION:RATE SCHEDULE - BLUE BAY COTTAGE (May 2026)\n\nWeekday Rate (Mon-Thu): PKR 18,000/night\nWeekend Rate (Fri-Sun): PKR 21,000/night\nMonthly Discount: 10% off\nSecurity Deposit: PKR 35,000\n\nAMENITIES:\n✓ 3 Bedrooms / 2 Bathrooms\n✓ Garden Area\n✓ WiFi\n✓ Air Conditioning\n✓ Parking (2 cars)
+LOCATION:Gulberg III\, Lahore\, Pakistan
+CATEGORIES:Rates,Blue Bay Cottage
+END:VEVENT
+
+;; ============================================================
+;; RENTAL 3: Mountain Peak Chalet
+;; ============================================================
+
+BEGIN:VEVENT
+UID:rental3-booking1-20260503@rentalms.com
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260510
+SUMMARY:⛰️ Mountain Peak Chalet - Bilal Hussain [BOOKED]
+DESCRIPTION:PROPERTY: Mountain Peak Chalet\nLOCATION: Murree\, Punjab\nRATE: PKR 35,000/night\nTOTAL: PKR 245,000\n\nGUEST DETAILS:\nName: Bilal Hussain\nPhone: +92-311-2345678\nEmail: bilal.h@email.com\nNationality: Pakistani\nGuests: 6 Adults\, 4 Children\nID: 35202-2345678-5\n\nNOTES: Eid holiday group. Bonfire requested. Mountain hiking planned.
+LOCATION:Murree\, Punjab\, Pakistan
+CATEGORIES:Rental,Booked,Mountain Peak Chalet
+X-RATE-PER-NIGHT:PKR 35000
+X-TOTAL-AMOUNT:PKR 245000
+X-GUEST-NAME:Bilal Hussain
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Bilal Hussain at Mountain Peak Chalet
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental3-booking2-20260518@rentalms.com
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260524
+SUMMARY:⛰️ Mountain Peak Chalet - Liu Wei [BOOKED]
+DESCRIPTION:PROPERTY: Mountain Peak Chalet\nLOCATION: Murree\, Punjab\nRATE: PKR 38,000/night (Peak Season)\nTOTAL: PKR 228,000\n\nGUEST DETAILS:\nName: Liu Wei\nPhone: +86-139-12345678\nEmail: liu.wei@163.com\nNationality: Chinese\nGuests: 2 Adults\nPassport: E12345678\n\nNOTES: Chinese tourist. Mandarin guide arranged. Nature photography trip.
+LOCATION:Murree\, Punjab\, Pakistan
+CATEGORIES:Rental,Booked,Mountain Peak Chalet
+X-RATE-PER-NIGHT:PKR 38000
+X-TOTAL-AMOUNT:PKR 228000
+X-GUEST-NAME:Liu Wei
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Liu Wei at Mountain Peak Chalet
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental3-rate-may2026@rentalms.com
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260531
+SUMMARY:💰 Mountain Peak Chalet - May 2026 Rates
+DESCRIPTION:RATE SCHEDULE - MOUNTAIN PEAK CHALET (May 2026)\n\nWeekday Rate: PKR 35,000/night\nWeekend Rate: PKR 40,000/night\nPeak Season Surcharge: +PKR 3,000/night\nSecurity Deposit: PKR 70,000\n\nAMENITIES:\n✓ 5 Bedrooms / 3 Bathrooms\n✓ Mountain View\n✓ Fireplace\n✓ Heated Rooms\n✓ BBQ & Bonfire Area\n✓ Snowfall View (Winter)\n✓ Hiking Trail Access
+LOCATION:Murree\, Punjab\, Pakistan
+CATEGORIES:Rates,Mountain Peak Chalet
+END:VEVENT
+
+;; ============================================================
+;; RENTAL 4: City Central Apartment
+;; ============================================================
+
+BEGIN:VEVENT
+UID:rental4-booking1-20260501@rentalms.com
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260504
+SUMMARY:🏢 City Central Apt - Ayesha Siddiqui [BOOKED]
+DESCRIPTION:PROPERTY: City Central Apartment\nLOCATION: Model Town\, Lahore\nRATE: PKR 12,000/night\nTOTAL: PKR 36,000\n\nGUEST DETAILS:\nName: Ayesha Siddiqui\nPhone: +92-302-3456789\nEmail: ayesha.s@gmail.com\nNationality: Pakistani\nGuests: 2 Adults\nID: 35202-3456789-6\n\nNOTES: Business trip. High-speed WiFi essential. Late check-out requested.
+LOCATION:Model Town\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,City Central Apartment
+X-RATE-PER-NIGHT:PKR 12000
+X-TOTAL-AMOUNT:PKR 36000
+X-GUEST-NAME:Ayesha Siddiqui
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Ayesha Siddiqui at City Central Apartment
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental4-booking2-20260508@rentalms.com
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260515
+SUMMARY:🏢 City Central Apt - Omar Sheikh [BOOKED]
+DESCRIPTION:PROPERTY: City Central Apartment\nLOCATION: Model Town\, Lahore\nRATE: PKR 12,000/night\nTOTAL: PKR 84,000\n\nGUEST DETAILS:\nName: Omar Sheikh\nPhone: +92-315-4567891\nEmail: omar.sheikh@outlook.com\nNationality: Pakistani\nGuests: 1 Adult\nID: 35202-4567891-7\n\nNOTES: Monthly business traveler. Repeat customer - 10% loyalty discount applied.
+LOCATION:Model Town\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,City Central Apartment
+X-RATE-PER-NIGHT:PKR 10800
+X-TOTAL-AMOUNT:PKR 75600
+X-GUEST-NAME:Omar Sheikh
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Omar Sheikh at City Central Apartment
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental4-booking3-20260522@rentalms.com
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260531
+SUMMARY:🏢 City Central Apt - Nadia Akhtar [BOOKED]
+DESCRIPTION:PROPERTY: City Central Apartment\nLOCATION: Model Town\, Lahore\nRATE: PKR 12,000/night\nTOTAL: PKR 108,000\n\nGUEST DETAILS:\nName: Nadia Akhtar\nPhone: +92-323-5678902\nEmail: nadia.akhtar@email.com\nNationality: Pakistani\nGuests: 2 Adults\, 1 Child\nID: 35202-5678902-8\n\nNOTES: Relocation stay while new home is being set up.
+LOCATION:Model Town\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,City Central Apartment
+X-RATE-PER-NIGHT:PKR 12000
+X-TOTAL-AMOUNT:PKR 108000
+X-GUEST-NAME:Nadia Akhtar
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Nadia Akhtar at City Central Apartment
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental4-rate-may2026@rentalms.com
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260531
+SUMMARY:💰 City Central Apt - May 2026 Rates
+DESCRIPTION:RATE SCHEDULE - CITY CENTRAL APARTMENT (May 2026)\n\nNightly Rate: PKR 12,000/night\nWeekend Rate: PKR 14,000/night\nMonthly Rate: PKR 280,000/month\nLoyalty Discount: 10% for repeat guests\nSecurity Deposit: PKR 25,000\n\nAMENITIES:\n✓ 2 Bedrooms / 1 Bathroom\n✓ Central Location\n✓ WiFi 200Mbps\n✓ Smart TV\n✓ Fully Furnished\n✓ Gym Access
+LOCATION:Model Town\, Lahore\, Pakistan
+CATEGORIES:Rates,City Central Apartment
+END:VEVENT
+
+;; ============================================================
+;; RENTAL 5: Riverside Retreat
+;; ============================================================
+
+BEGIN:VEVENT
+UID:rental5-booking1-20260504@rentalms.com
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260511
+SUMMARY:🌊 Riverside Retreat - Hamza Ali [BOOKED]
+DESCRIPTION:PROPERTY: Riverside Retreat\nLOCATION: Ravi Road\, Lahore\nRATE: PKR 22,000/night\nTOTAL: PKR 154,000\n\nGUEST DETAILS:\nName: Hamza Ali\nPhone: +92-312-6789013\nEmail: hamza.ali@email.com\nNationality: Pakistani\nGuests: 5 Adults\, 2 Children\nID: 35202-6789013-9\n\nNOTES: Wedding party preparation. Outdoor ceremony planned. Catering team will visit on day 3.
+LOCATION:Ravi Road\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Riverside Retreat
+X-RATE-PER-NIGHT:PKR 22000
+X-TOTAL-AMOUNT:PKR 154000
+X-GUEST-NAME:Hamza Ali
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Hamza Ali at Riverside Retreat
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental5-booking2-20260519@rentalms.com
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260525
+SUMMARY:🌊 Riverside Retreat - Priya Sharma [BOOKED]
+DESCRIPTION:PROPERTY: Riverside Retreat\nLOCATION: Ravi Road\, Lahore\nRATE: PKR 22,000/night\nTOTAL: PKR 132,000\n\nGUEST DETAILS:\nName: Priya Sharma\nPhone: +91-98765-43210\nEmail: priya.sharma@gmail.com\nNationality: Indian\nGuests: 4 Adults\nPassport: J1234567\n\nNOTES: Visa confirmed. River view rooms preferred. Yoga/meditation retreat group.
+LOCATION:Ravi Road\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Riverside Retreat
+X-RATE-PER-NIGHT:PKR 22000
+X-TOTAL-AMOUNT:PKR 132000
+X-GUEST-NAME:Priya Sharma
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Priya Sharma at Riverside Retreat
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental5-rate-may2026@rentalms.com
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260531
+SUMMARY:💰 Riverside Retreat - May 2026 Rates
+DESCRIPTION:RATE SCHEDULE - RIVERSIDE RETREAT (May 2026)\n\nWeekday Rate: PKR 22,000/night\nWeekend Rate: PKR 26,000/night\nEvent/Wedding Package: PKR 45,000/night\nSecurity Deposit: PKR 45,000\n\nAMENITIES:\n✓ 4 Bedrooms / 3 Bathrooms\n✓ River View\n✓ Large Lawn\n✓ Outdoor Event Space\n✓ BBQ\n✓ Kayaks Available\n✓ WiFi
+LOCATION:Ravi Road\, Lahore\, Pakistan
+CATEGORIES:Rates,Riverside Retreat
+END:VEVENT
+
+;; ============================================================
+;; RENTAL 6: Garden Paradise
+;; ============================================================
+
+BEGIN:VEVENT
+UID:rental6-booking1-20260501@rentalms.com
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260509
+SUMMARY:🌿 Garden Paradise - Zara Qureshi [BOOKED]
+DESCRIPTION:PROPERTY: Garden Paradise\nLOCATION: Johar Town\, Lahore\nRATE: PKR 20,000/night\nTOTAL: PKR 160,000\n\nGUEST DETAILS:\nName: Zara Qureshi\nPhone: +92-307-7890124\nEmail: zara.q@email.com\nNationality: Pakistani\nGuests: 4 Adults\, 2 Children\nID: 35202-7890124-10\n\nNOTES: Family gathering. Garden area booking confirmed. Catering allowed.
+LOCATION:Johar Town\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Garden Paradise
+X-RATE-PER-NIGHT:PKR 20000
+X-TOTAL-AMOUNT:PKR 160000
+X-GUEST-NAME:Zara Qureshi
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Zara Qureshi at Garden Paradise
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental6-booking2-20260515@rentalms.com
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260522
+SUMMARY:🌿 Garden Paradise - Ali Hassan [BOOKED]
+DESCRIPTION:PROPERTY: Garden Paradise\nLOCATION: Johar Town\, Lahore\nRATE: PKR 20,000/night\nTOTAL: PKR 140,000\n\nGUEST DETAILS:\nName: Ali Hassan\nPhone: +92-318-8901235\nEmail: ali.hassan@outlook.com\nNationality: Pakistani\nGuests: 2 Adults\, 3 Children\nID: 35202-8901235-11\n\nNOTES: School holiday break. Kids activities needed. Swimming pool use confirmed.
+LOCATION:Johar Town\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Garden Paradise
+X-RATE-PER-NIGHT:PKR 20000
+X-TOTAL-AMOUNT:PKR 140000
+X-GUEST-NAME:Ali Hassan
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Ali Hassan at Garden Paradise
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental6-rate-may2026@rentalms.com
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260531
+SUMMARY:💰 Garden Paradise - May 2026 Rates
+DESCRIPTION:RATE SCHEDULE - GARDEN PARADISE (May 2026)\n\nWeekday Rate: PKR 20,000/night\nWeekend Rate: PKR 24,000/night\nMonthly Rate: PKR 450,000/month\nSecurity Deposit: PKR 40,000\n\nAMENITIES:\n✓ 3 Bedrooms / 2 Bathrooms\n✓ Large Garden (10 Marla)\n✓ Swimming Pool\n✓ BBQ Area\n✓ WiFi\n✓ Parking (4 cars)\n✓ Outdoor Dining Area
+LOCATION:Johar Town\, Lahore\, Pakistan
+CATEGORIES:Rates,Garden Paradise
+END:VEVENT
+
+;; ============================================================
+;; RENTAL 7: Heritage Haveli
+;; ============================================================
+
+BEGIN:VEVENT
+UID:rental7-booking1-20260502@rentalms.com
+DTSTART;VALUE=DATE:20260502
+DTEND;VALUE=DATE:20260509
+SUMMARY:🏛️ Heritage Haveli - Elena Popov [BOOKED]
+DESCRIPTION:PROPERTY: Heritage Haveli\nLOCATION: Walled City\, Lahore\nRATE: PKR 45,000/night\nTOTAL: PKR 315,000\n\nGUEST DETAILS:\nName: Elena Popov\nPhone: +7-916-1234567\nEmail: elena.popov@mail.ru\nNationality: Russian\nGuests: 2 Adults\nPassport: 71 2345678\n\nNOTES: Cultural tourism. Architectural photography permit secured. Urdu interpreter requested.
+LOCATION:Walled City\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Heritage Haveli
+X-RATE-PER-NIGHT:PKR 45000
+X-TOTAL-AMOUNT:PKR 315000
+X-GUEST-NAME:Elena Popov
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Elena Popov at Heritage Haveli
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental7-booking2-20260517@rentalms.com
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260524
+SUMMARY:🏛️ Heritage Haveli - Tariq Mahmood [BOOKED]
+DESCRIPTION:PROPERTY: Heritage Haveli\nLOCATION: Walled City\, Lahore\nRATE: PKR 45,000/night\nTOTAL: PKR 315,000\n\nGUEST DETAILS:\nName: Tariq Mahmood\nPhone: +92-300-9012346\nEmail: tariq.m@gmail.com\nNationality: Pakistani\nGuests: 4 Adults\nID: 35202-9012346-12\n\nNOTES: Film shoot location. Production crew of 8. Additional lighting equipment permission granted.
+LOCATION:Walled City\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Heritage Haveli
+X-RATE-PER-NIGHT:PKR 45000
+X-TOTAL-AMOUNT:PKR 315000
+X-GUEST-NAME:Tariq Mahmood
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Tariq Mahmood at Heritage Haveli
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental7-rate-may2026@rentalms.com
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260531
+SUMMARY:💰 Heritage Haveli - May 2026 Rates
+DESCRIPTION:RATE SCHEDULE - HERITAGE HAVELI (May 2026)\n\nNightly Rate: PKR 45,000/night\nFilm/Event Rate: PKR 80,000/night\nWeekend Premium: +PKR 5,000/night\nSecurity Deposit: PKR 100,000\n\nAMENITIES:\n✓ 6 Bedrooms / 5 Bathrooms\n✓ 200-Year-Old Architecture\n✓ Courtyard\n✓ Traditional Decor\n✓ Rooftop Terrace\n✓ Cultural Experience Package\n✓ Chef on Request
+LOCATION:Walled City\, Lahore\, Pakistan
+CATEGORIES:Rates,Heritage Haveli
+END:VEVENT
+
+;; ============================================================
+;; RENTAL 8: Lakeside Bungalow
+;; ============================================================
+
+BEGIN:VEVENT
+UID:rental8-booking1-20260505@rentalms.com
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260512
+SUMMARY:🏖️ Lakeside Bungalow - Kamran Ashraf [BOOKED]
+DESCRIPTION:PROPERTY: Lakeside Bungalow\nLOCATION: Lake Road\, Lahore\nRATE: PKR 30,000/night\nTOTAL: PKR 210,000\n\nGUEST DETAILS:\nName: Kamran Ashraf\nPhone: +92-325-0123457\nEmail: kamran.a@email.com\nNationality: Pakistani\nGuests: 3 Adults\, 2 Children\nID: 35202-0123457-13\n\nNOTES: Corporate retreat. Conference room setup needed. Projector equipment required.
+LOCATION:Lake Road\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Lakeside Bungalow
+X-RATE-PER-NIGHT:PKR 30000
+X-TOTAL-AMOUNT:PKR 210000
+X-GUEST-NAME:Kamran Ashraf
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Kamran Ashraf at Lakeside Bungalow
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental8-booking2-20260520@rentalms.com
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260528
+SUMMARY:🏖️ Lakeside Bungalow - Maria Santos [BOOKED]
+DESCRIPTION:PROPERTY: Lakeside Bungalow\nLOCATION: Lake Road\, Lahore\nRATE: PKR 32,000/night (Peak)\nTOTAL: PKR 256,000\n\nGUEST DETAILS:\nName: Maria Santos\nPhone: +63-917-1234567\nEmail: maria.santos@gmail.com\nNationality: Filipino\nGuests: 2 Adults\nPassport: AA1234567\n\nNOTES: Honeymoon couple. Romantic setup requested. Flower decoration on arrival.
+LOCATION:Lake Road\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Lakeside Bungalow
+X-RATE-PER-NIGHT:PKR 32000
+X-TOTAL-AMOUNT:PKR 256000
+X-GUEST-NAME:Maria Santos
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Maria Santos at Lakeside Bungalow
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental8-rate-may2026@rentalms.com
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260531
+SUMMARY:💰 Lakeside Bungalow - May 2026 Rates
+DESCRIPTION:RATE SCHEDULE - LAKESIDE BUNGALOW (May 2026)\n\nWeekday Rate: PKR 30,000/night\nWeekend Rate: PKR 35,000/night\nHoneymoon Package: PKR 38,000/night\nCorporate Package: PKR 28,000/night\nSecurity Deposit: PKR 60,000\n\nAMENITIES:\n✓ 4 Bedrooms / 3 Bathrooms\n✓ Lake View\n✓ Private Jetty\n✓ Fishing Equipment\n✓ Speedboat Rental Available\n✓ BBQ\n✓ WiFi
+LOCATION:Lake Road\, Lahore\, Pakistan
+CATEGORIES:Rates,Lakeside Bungalow
+END:VEVENT
+
+;; ============================================================
+;; RENTAL 9: Downtown Studio
+;; ============================================================
+
+BEGIN:VEVENT
+UID:rental9-booking1-20260501@rentalms.com
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260507
+SUMMARY:🏙️ Downtown Studio - Farhan Khalid [BOOKED]
+DESCRIPTION:PROPERTY: Downtown Studio\nLOCATION: MM Alam Road\, Lahore\nRATE: PKR 8,000/night\nTOTAL: PKR 48,000\n\nGUEST DETAILS:\nName: Farhan Khalid\nPhone: +92-330-1234568\nEmail: farhan.k@email.com\nNationality: Pakistani\nGuests: 1 Adult\nID: 35202-1234568-14\n\nNOTES: Freelancer. Needs dedicated workspace. Standing desk requested.
+LOCATION:MM Alam Road\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Downtown Studio
+X-RATE-PER-NIGHT:PKR 8000
+X-TOTAL-AMOUNT:PKR 48000
+X-GUEST-NAME:Farhan Khalid
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Farhan Khalid at Downtown Studio
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental9-booking2-20260510@rentalms.com
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260518
+SUMMARY:🏙️ Downtown Studio - Sana Mirza [BOOKED]
+DESCRIPTION:PROPERTY: Downtown Studio\nLOCATION: MM Alam Road\, Lahore\nRATE: PKR 8,000/night\nTOTAL: PKR 64,000\n\nGUEST DETAILS:\nName: Sana Mirza\nPhone: +92-342-2345679\nEmail: sana.mirza@yahoo.com\nNationality: Pakistani\nGuests: 2 Adults\nID: 35202-2345679-15\n\nNOTES: Medical internship rotation. Hospital nearby. Early morning schedule.
+LOCATION:MM Alam Road\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Downtown Studio
+X-RATE-PER-NIGHT:PKR 8000
+X-TOTAL-AMOUNT:PKR 64000
+X-GUEST-NAME:Sana Mirza
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Sana Mirza at Downtown Studio
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental9-booking3-20260521@rentalms.com
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260531
+SUMMARY:🏙️ Downtown Studio - Hassan Rauf [BOOKED]
+DESCRIPTION:PROPERTY: Downtown Studio\nLOCATION: MM Alam Road\, Lahore\nRATE: PKR 8,000/night\nTOTAL: PKR 80,000\n\nGUEST DETAILS:\nName: Hassan Rauf\nPhone: +92-336-3456780\nEmail: hassan.rauf@gmail.com\nNationality: Pakistani\nGuests: 1 Adult\nID: 35202-3456780-16\n\nNOTES: University student. Exam season. Quiet environment essential.
+LOCATION:MM Alam Road\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Downtown Studio
+X-RATE-PER-NIGHT:PKR 8000
+X-TOTAL-AMOUNT:PKR 80000
+X-GUEST-NAME:Hassan Rauf
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Hassan Rauf at Downtown Studio
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental9-rate-may2026@rentalms.com
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260531
+SUMMARY:💰 Downtown Studio - May 2026 Rates
+DESCRIPTION:RATE SCHEDULE - DOWNTOWN STUDIO (May 2026)\n\nNightly Rate: PKR 8,000/night\nWeekly Rate: PKR 50,000/week\nMonthly Rate: PKR 180,000/month\nSecurity Deposit: PKR 15,000\n\nAMENITIES:\n✓ Studio (1 Room)\n✓ Prime Location\n✓ WiFi 300Mbps\n✓ Smart TV\n✓ Mini Kitchen\n✓ 24/7 Security\n✓ Laundry Access
+LOCATION:MM Alam Road\, Lahore\, Pakistan
+CATEGORIES:Rates,Downtown Studio
+END:VEVENT
+
+;; ============================================================
+;; RENTAL 10: Grand Farmhouse
+;; ============================================================
+
+BEGIN:VEVENT
+UID:rental10-booking1-20260503@rentalms.com
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260513
+SUMMARY:🌾 Grand Farmhouse - Rehman Family [BOOKED]
+DESCRIPTION:PROPERTY: Grand Farmhouse\nLOCATION: Barki Road\, Lahore\nRATE: PKR 55,000/night\nTOTAL: PKR 550,000\n\nGUEST DETAILS:\nName: Abdul Rehman\nPhone: +92-301-4567891\nEmail: a.rehman@family.com\nNationality: Pakistani\nGuests: 12 Adults\, 8 Children\nID: 35202-4567891-17\n\nNOTES: Large family reunion. Full property exclusive access. In-house cook requested. Cricket ground included.
+LOCATION:Barki Road\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Grand Farmhouse
+X-RATE-PER-NIGHT:PKR 55000
+X-TOTAL-AMOUNT:PKR 550000
+X-GUEST-NAME:Abdul Rehman
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Abdul Rehman (Rehman Family) at Grand Farmhouse
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental10-booking2-20260519@rentalms.com
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260531
+SUMMARY:🌾 Grand Farmhouse - Corporate Event Group [BOOKED]
+DESCRIPTION:PROPERTY: Grand Farmhouse\nLOCATION: Barki Road\, Lahore\nRATE: PKR 65,000/night (Event Rate)\nTOTAL: PKR 780,000\n\nGUEST DETAILS:\nName: Imran Chaudhry (Event Organizer)\nPhone: +92-304-5678902\nEmail: imran.c@eventco.pk\nNationality: Pakistani\nGuests: 50+ Attendees\nCompany: EventCo Pakistan\nID: 35202-5678902-18\n\nNOTES: Corporate awards ceremony. Stage setup team arriving day before. Sound system\, lighting\, and catering team confirmed. VIP guests list submitted.
+LOCATION:Barki Road\, Lahore\, Pakistan
+CATEGORIES:Rental,Booked,Grand Farmhouse
+X-RATE-PER-NIGHT:PKR 65000
+X-TOTAL-AMOUNT:PKR 780000
+X-GUEST-NAME:Imran Chaudhry
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Guest Check-in Tomorrow: Corporate Event at Grand Farmhouse (EventCo Pakistan)
+END:VALARM
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental10-rate-may2026@rentalms.com
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260531
+SUMMARY:💰 Grand Farmhouse - May 2026 Rates
+DESCRIPTION:RATE SCHEDULE - GRAND FARMHOUSE (May 2026)\n\nStandard Rate: PKR 55,000/night\nEvent/Corporate Rate: PKR 65,000/night\nWeekend Premium: +PKR 8,000/night\nSecurity Deposit: PKR 150,000\n\nAMENITIES:\n✓ 8 Bedrooms / 6 Bathrooms\n✓ 2 Acres of Land\n✓ Cricket/Sports Ground\n✓ Swimming Pool\n✓ Outdoor Event Space (200 pax)\n✓ In-House Cook Available\n✓ Generator Backup\n✓ 4 Car Parking\n✓ WiFi Throughout\n✓ Security Staff
+LOCATION:Barki Road\, Lahore\, Pakistan
+CATEGORIES:Rates,Grand Farmhouse
+END:VEVENT
+
+;; ============================================================
+;; MAINTENANCE & BLOCKED DATES
+;; ============================================================
+
+BEGIN:VEVENT
+UID:rental1-maintenance-20260507@rentalms.com
+DTSTART;VALUE=DATE:20260507
+DTEND;VALUE=DATE:20260510
+SUMMARY:🔧 Sunset Villa - Maintenance/Cleaning
+DESCRIPTION:Deep cleaning and maintenance between bookings.\nAC servicing\, pool cleaning\, linen replacement.
+LOCATION:DHA Phase 5\, Lahore\, Pakistan
+CATEGORIES:Maintenance,Sunset Villa
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental3-maintenance-20260512@rentalms.com
+DTSTART;VALUE=DATE:20260512
+DTEND;VALUE=DATE:20260518
+SUMMARY:🔧 Mountain Peak Chalet - Maintenance
+DESCRIPTION:Plumbing repairs\, roof inspection\, heating system check.
+LOCATION:Murree\, Punjab\, Pakistan
+CATEGORIES:Maintenance,Mountain Peak Chalet
+END:VEVENT
+
+BEGIN:VEVENT
+UID:rental7-maintenance-20260511@rentalms.com
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260517
+SUMMARY:🔧 Heritage Haveli - Restoration Work
+DESCRIPTION:Heritage restoration work on main courtyard.\nLicensed contractor: Master Ghulam Hussain.
+LOCATION:Walled City\, Lahore\, Pakistan
+CATEGORIES:Maintenance,Heritage Haveli
+END:VEVENT
+
+END:VCALENDAR
